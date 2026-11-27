@@ -140,10 +140,9 @@ export const Contact =()=>{
                                         <input
                                         id="email"
                                         type="email"
-                                                                                  pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
 
                                         required
-                                          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
 
                                         placeholder="your@mail.com"
                                         value={formData.email}

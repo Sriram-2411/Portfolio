@@ -93,8 +93,8 @@ import { Download } from "lucide-react";
 export const AnimatedBorderButton = () => {
   const handleDownload = () => {
     const link = document.createElement("a");
-    link.href = "/Projects/Resume.pdf";
-    link.download = "Resume.pdf";
+    link.href = "/Projects/S_Sriram.pdf";
+    link.download = "S_Sriram.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
